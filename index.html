@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sumayya Islam — Software Developer &amp; Machine Learning Researcher</title>
+    <meta
+      name="description"
+      content="Portfolio of Sumayya Islam, undergraduate at the Institute of Information Technology (IIT), Jahangirnagar University. Focused on full-stack web engineering, applied machine learning, and AI-enabled software systems."
+    />
+    <meta name="author" content="Sumayya Islam" />
+    <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0F1117" media="(prefers-color-scheme: dark)" />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Sumayya Islam — Software Developer &amp; Machine Learning Researcher"
+    />
+    <meta
+      property="og:description"
+      content="Undergraduate at IIT, Jahangirnagar University specializing in Software Development, Applied Machine Learning, and AI-enabled software systems. IEEE CS BDC Symposium 2026 Researcher."
+    />
+    <meta property="og:image" content="/assets/profile.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Sumayya Islam — Software Developer &amp; Machine Learning Researcher"
+    />
+    <meta
+      name="twitter:description"
+      content="Full-stack web engineering, applied machine learning, and IEEE software evolution research."
+    />
+    <meta name="twitter:image" content="/assets/profile.jpg" />
+
+    <!-- Minimal Monogram Favicon -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231C1917'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23E5A93C'%3ES.%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Google Fonts: Plus Jakarta Sans, Inter, Fraunces -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent dark-mode flash on load (defaults to warm Light Mode unless user chose Dark Mode) -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('sumayya-theme');
+          if (stored === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FAF9F6] text-[#1C1917] dark:bg-[#0F1117] dark:text-[#F5F2EB] antialiased selection:bg-[#C98A18]/20 selection:text-[#1C1917] dark:selection:bg-[#E5A93C]/25 dark:selection:text-[#F5F2EB]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
